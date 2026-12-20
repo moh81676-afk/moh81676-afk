@@ -94,45 +94,9 @@ More on the [portfolio](https://mohamed-ali-portfolio.mo-engineer.workers.dev/).
 
 ## Skills
 
-<details open>
-<summary><b>Business intelligence</b></summary>
-<br/>
+<img src="assets/skills.svg" alt="Skills: Excel, Power BI, Tableau, SQL, Python, Pandas, NumPy, Jupyter, Git, GitHub" width="100%" />
 
-Power BI, Power Query, DAX, star-schema modeling, Tableau.
-
-</details>
-
-<details>
-<summary><b>Spreadsheets</b></summary>
-<br/>
-
-Excel: formulas, pivot tables, conditional formatting, dashboards, KPI design.
-
-</details>
-
-<details>
-<summary><b>Databases</b></summary>
-<br/>
-
-SQL: SELECT, JOINs, aggregations.
-
-</details>
-
-<details>
-<summary><b>Programming</b> &nbsp;·&nbsp; currently learning</summary>
-<br/>
-
-Python for data analysis: Pandas, NumPy, Jupyter.
-
-</details>
-
-<details>
-<summary><b>Tooling</b></summary>
-<br/>
-
-Git, GitHub, VS Code.
-
-</details>
+**Business intelligence:** Power BI, Power Query, DAX, star-schema modeling, Tableau. &nbsp;·&nbsp; **Spreadsheets:** Excel formulas, pivot tables, conditional formatting, dashboards. &nbsp;·&nbsp; **Databases:** SQL (SELECT, JOINs, aggregations). &nbsp;·&nbsp; **Programming:** Python, Pandas, NumPy, Jupyter (currently learning). &nbsp;·&nbsp; **Tooling:** Git, GitHub, VS Code.
 
 ## Certificates
 

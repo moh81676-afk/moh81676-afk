@@ -1,0 +1,196 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="540" viewBox="0 0 1600 540" role="img" aria-label="Skills: Excel, Power BI, Tableau, SQL, Python, Pandas, NumPy, Jupyter, Git, GitHub">
+<style>@font-face{font-family:"SpaceMonoX";src:url(data:font/woff2;base64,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) format("woff2")}.mo{font-family:"SpaceMonoX",ui-monospace,Menlo,Consolas,monospace}</style>
+<defs><linearGradient id="tile" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#141a26"/><stop offset="1" stop-color="#0a0d14"/></linearGradient>
+<radialGradient id="halo" cx=".5" cy=".4" r=".6"><stop offset="0" stop-color="#5a78ff" stop-opacity=".18"/><stop offset="1" stop-color="#5a78ff" stop-opacity="0"/></radialGradient></defs>
+<rect width="1600" height="540" fill="#050505" opacity="0"/>
+<g transform="translate(60 30)" opacity="0">
+  <animate attributeName="opacity" from="0" to="1" dur="0.7s" begin="0.00s" fill="freeze"/>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" dur="4.0s" begin="0.00s" repeatCount="indefinite" calcMode="spline" keyTimes="0;.5;1" keySplines="0.4 0 0.2 1;0.4 0 0.2 1"/>
+    <rect width="280" height="230" rx="22" fill="url(#tile)" stroke="#1d2431" stroke-width="1.5"/>
+    <rect width="280" height="230" rx="22" fill="url(#halo)"/>
+    <g transform="translate(140 98)"><rect x="-44" y="-44" width="88" height="88" rx="16" fill="#217346"/>
+<rect x="-44" y="-44" width="30" height="88" rx="16" fill="#185c37"/>
+<path d="M-30 -20L-6 20M-6 -20L-30 20" stroke="#fff" stroke-width="9" stroke-linecap="round" fill="none" stroke-dasharray="60" stroke-dashoffset="60">
+  <animate attributeName="stroke-dashoffset" values="60;0;0;60" keyTimes="0;0.25;0.92;1" dur="4s" repeatCount="indefinite"/></path>
+<g stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".9">
+  <line x1="10" y1="-22" x2="32" y2="-22"><animate attributeName="opacity" values=".2;1;.2" dur="2.4s" begin="0s" repeatCount="indefinite" /></line>
+  <line x1="10" y1="-4" x2="32" y2="-4"><animate attributeName="opacity" values=".2;1;.2" dur="2.4s" begin=".4s" repeatCount="indefinite" /></line>
+  <line x1="10" y1="14" x2="32" y2="14"><animate attributeName="opacity" values=".2;1;.2" dur="2.4s" begin=".8s" repeatCount="indefinite" /></line>
+  <line x1="10" y1="32" x2="26" y2="32"><animate attributeName="opacity" values=".2;1;.2" dur="2.4s" begin="1.2s" repeatCount="indefinite" /></line>
+</g></g>
+    <text x="140" y="196" text-anchor="middle" class="mo" font-size="15" letter-spacing="3.5" fill="#aab2c2">EXCEL</text>
+  </g>
+</g>
+<g transform="translate(360 30)" opacity="0">
+  <animate attributeName="opacity" from="0" to="1" dur="0.7s" begin="0.12s" fill="freeze"/>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" dur="4.6s" begin="0.12s" repeatCount="indefinite" calcMode="spline" keyTimes="0;.5;1" keySplines="0.4 0 0.2 1;0.4 0 0.2 1"/>
+    <rect width="280" height="230" rx="22" fill="url(#tile)" stroke="#1d2431" stroke-width="1.5"/>
+    <rect width="280" height="230" rx="22" fill="url(#halo)"/>
+    <g transform="translate(140 98)"><rect x="-34" y="14" width="22" height="30" rx="5" fill="#f2c811">
+  <animate attributeName="height" values="30;56;30" dur="2.6s" begin="0.0s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.4 0 0.2 1;0.4 0 0.2 1"/>
+  <animate attributeName="y" values="14;-12;14" dur="2.6s" begin="0.0s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.4 0 0.2 1;0.4 0 0.2 1"/></rect>
+<rect x="-9" y="-16" width="22" height="60" rx="5" fill="#e0a800">
+  <animate attributeName="height" values="60;90;60" dur="2.6s" begin="0.35s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.4 0 0.2 1;0.4 0 0.2 1"/>
+  <animate attributeName="y" values="-16;-46;-16" dur="2.6s" begin="0.35s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.4 0 0.2 1;0.4 0 0.2 1"/></rect>
+<rect x="16" y="0" width="22" height="44" rx="5" fill="#ffd94d">
+  <animate attributeName="height" values="44;76;44" dur="2.6s" begin="0.7s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.4 0 0.2 1;0.4 0 0.2 1"/>
+  <animate attributeName="y" values="0;-32;0" dur="2.6s" begin="0.7s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.4 0 0.2 1;0.4 0 0.2 1"/></rect>
+</g>
+    <text x="140" y="196" text-anchor="middle" class="mo" font-size="15" letter-spacing="3.5" fill="#aab2c2">POWER BI</text>
+  </g>
+</g>
+<g transform="translate(660 30)" opacity="0">
+  <animate attributeName="opacity" from="0" to="1" dur="0.7s" begin="0.24s" fill="freeze"/>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" dur="5.2s" begin="0.24s" repeatCount="indefinite" calcMode="spline" keyTimes="0;.5;1" keySplines="0.4 0 0.2 1;0.4 0 0.2 1"/>
+    <rect width="280" height="230" rx="22" fill="url(#tile)" stroke="#1d2431" stroke-width="1.5"/>
+    <rect width="280" height="230" rx="22" fill="url(#halo)"/>
+    <g transform="translate(140 98)"><g transform="translate(0 0) scale(1.5)"><g>
+  <path d="M-3 -10V10M-10 -3H10" stroke="#1f4e9c" stroke-width="5" stroke-linecap="round"/>
+  <animateTransform attributeName="transform" type="scale" values="1;1.35;1" dur="2.8s" begin="0s" repeatCount="indefinite"/></g></g>
+<g transform="translate(0 -30) scale(1)"><g>
+  <path d="M-3 -10V10M-10 -3H10" stroke="#e8762c" stroke-width="5" stroke-linecap="round"/>
+  <animateTransform attributeName="transform" type="scale" values="1;1.35;1" dur="2.8s" begin="0.3s" repeatCount="indefinite"/></g></g>
+<g transform="translate(0 30) scale(1)"><g>
+  <path d="M-3 -10V10M-10 -3H10" stroke="#5b8def" stroke-width="5" stroke-linecap="round"/>
+  <animateTransform attributeName="transform" type="scale" values="1;1.35;1" dur="2.8s" begin="0.6s" repeatCount="indefinite"/></g></g>
+<g transform="translate(-30 0) scale(1)"><g>
+  <path d="M-3 -10V10M-10 -3H10" stroke="#2a6ebb" stroke-width="5" stroke-linecap="round"/>
+  <animateTransform attributeName="transform" type="scale" values="1;1.35;1" dur="2.8s" begin="0.9s" repeatCount="indefinite"/></g></g>
+<g transform="translate(30 0) scale(1)"><g>
+  <path d="M-3 -10V10M-10 -3H10" stroke="#e8762c" stroke-width="5" stroke-linecap="round"/>
+  <animateTransform attributeName="transform" type="scale" values="1;1.35;1" dur="2.8s" begin="1.2s" repeatCount="indefinite"/></g></g>
+<g transform="translate(-20 -22) scale(0.6)"><g>
+  <path d="M-3 -10V10M-10 -3H10" stroke="#59a14f" stroke-width="5" stroke-linecap="round"/>
+  <animateTransform attributeName="transform" type="scale" values="1;1.35;1" dur="2.8s" begin="1.5s" repeatCount="indefinite"/></g></g>
+<g transform="translate(20 22) scale(0.6)"><g>
+  <path d="M-3 -10V10M-10 -3H10" stroke="#59a14f" stroke-width="5" stroke-linecap="round"/>
+  <animateTransform attributeName="transform" type="scale" values="1;1.35;1" dur="2.8s" begin="1.8s" repeatCount="indefinite"/></g></g>
+<g transform="translate(20 -22) scale(0.6)"><g>
+  <path d="M-3 -10V10M-10 -3H10" stroke="#e15759" stroke-width="5" stroke-linecap="round"/>
+  <animateTransform attributeName="transform" type="scale" values="1;1.35;1" dur="2.8s" begin="2.1s" repeatCount="indefinite"/></g></g>
+<g transform="translate(-20 22) scale(0.6)"><g>
+  <path d="M-3 -10V10M-10 -3H10" stroke="#76b7b2" stroke-width="5" stroke-linecap="round"/>
+  <animateTransform attributeName="transform" type="scale" values="1;1.35;1" dur="2.8s" begin="2.4s" repeatCount="indefinite"/></g></g>
+</g>
+    <text x="140" y="196" text-anchor="middle" class="mo" font-size="15" letter-spacing="3.5" fill="#aab2c2">TABLEAU</text>
+  </g>
+</g>
+<g transform="translate(960 30)" opacity="0">
+  <animate attributeName="opacity" from="0" to="1" dur="0.7s" begin="0.36s" fill="freeze"/>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" dur="4.0s" begin="0.36s" repeatCount="indefinite" calcMode="spline" keyTimes="0;.5;1" keySplines="0.4 0 0.2 1;0.4 0 0.2 1"/>
+    <rect width="280" height="230" rx="22" fill="url(#tile)" stroke="#1d2431" stroke-width="1.5"/>
+    <rect width="280" height="230" rx="22" fill="url(#halo)"/>
+    <g transform="translate(140 98)"><path d="M-34 -26V26C-34 38 34 38 34 26V-26" fill="#1c3f6e" stroke="#4f9cf0" stroke-width="3"/>
+<ellipse cx="0" cy="-26" rx="34" ry="12" fill="#2a5fa3" stroke="#4f9cf0" stroke-width="3"/>
+<path d="M-34 -4C-34 8 34 8 34 -4M-34 16C-34 28 34 28 34 16" fill="none" stroke="#4f9cf0" stroke-width="3"><animate attributeName="opacity" values="1;.35;1" dur="2.4s" begin="0s" repeatCount="indefinite" /></path>
+<rect x="-34" y="-6" width="68" height="10" rx="5" fill="#8cc4ff" opacity="0">
+  <animate attributeName="opacity" values="0;.55;0;0" keyTimes="0;.15;.4;1" dur="2.4s" repeatCount="indefinite"/>
+  <animate attributeName="y" values="-14;-14;12;12" keyTimes="0;.1;.8;1" dur="2.4s" repeatCount="indefinite"/></rect>
+<circle cx="-56" cy="0" r="5" fill="#f2c811">
+  <animate attributeName="cx" values="-60;-60;-34;-34" keyTimes="0;.05;.35;1" dur="2.4s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;.3;.4;1" dur="2.4s" repeatCount="indefinite"/></circle></g>
+    <text x="140" y="196" text-anchor="middle" class="mo" font-size="15" letter-spacing="3.5" fill="#aab2c2">SQL</text>
+  </g>
+</g>
+<g transform="translate(1260 30)" opacity="0">
+  <animate attributeName="opacity" from="0" to="1" dur="0.7s" begin="0.48s" fill="freeze"/>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" dur="4.6s" begin="0.48s" repeatCount="indefinite" calcMode="spline" keyTimes="0;.5;1" keySplines="0.4 0 0.2 1;0.4 0 0.2 1"/>
+    <rect width="280" height="230" rx="22" fill="url(#tile)" stroke="#1d2431" stroke-width="1.5"/>
+    <rect width="280" height="230" rx="22" fill="url(#halo)"/>
+    <g transform="translate(140 98)"><g>
+<path d="M-6 -42H10C24 -42 24 -34 24 -26V-14H-6C-18 -14 -18 -4 -18 4V10H-28C-40 10 -44 0 -44 -14C-44 -34 -34 -42 -6 -42Z" fill="#3776ab"/>
+<circle cx="-24" cy="-30" r="4.5" fill="#fff"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;5 -4;0 0" dur="3s" repeatCount="indefinite"/></g>
+<g>
+<path d="M6 42H-10C-24 42 -24 34 -24 26V14H6C18 14 18 4 18 -4V-10H28C40 -10 44 0 44 14C44 34 34 42 6 42Z" fill="#ffd43b"/>
+<circle cx="24" cy="30" r="4.5" fill="#3b3b3b"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;-5 4;0 0" dur="3s" repeatCount="indefinite"/></g></g>
+    <text x="140" y="196" text-anchor="middle" class="mo" font-size="15" letter-spacing="3.5" fill="#aab2c2">PYTHON</text>
+  </g>
+</g>
+<g transform="translate(60 280)" opacity="0">
+  <animate attributeName="opacity" from="0" to="1" dur="0.7s" begin="0.60s" fill="freeze"/>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" dur="5.2s" begin="0.60s" repeatCount="indefinite" calcMode="spline" keyTimes="0;.5;1" keySplines="0.4 0 0.2 1;0.4 0 0.2 1"/>
+    <rect width="280" height="230" rx="22" fill="url(#tile)" stroke="#1d2431" stroke-width="1.5"/>
+    <rect width="280" height="230" rx="22" fill="url(#halo)"/>
+    <g transform="translate(140 98)"><rect x="-30" y="4" width="16" height="40" rx="4" fill="#150458">
+  <animate attributeName="height" values="40;70;40" dur="2.2s" begin="0.0s" repeatCount="indefinite"/>
+  <animate attributeName="y" values="4;-26;4" dur="2.2s" begin="0.0s" repeatCount="indefinite"/></rect>
+<rect x="-8" y="20" width="16" height="24" rx="4" fill="#ffca00">
+  <animate attributeName="height" values="24;54;24" dur="2.2s" begin="0.3s" repeatCount="indefinite"/>
+  <animate attributeName="y" values="20;-10;20" dur="2.2s" begin="0.3s" repeatCount="indefinite"/></rect>
+<rect x="14" y="14" width="16" height="30" rx="4" fill="#e70488">
+  <animate attributeName="height" values="30;62;30" dur="2.2s" begin="0.6s" repeatCount="indefinite"/>
+  <animate attributeName="y" values="14;-18;14" dur="2.2s" begin="0.6s" repeatCount="indefinite"/></rect>
+<rect x="34" y="-20" width="10" height="10" rx="2" fill="#e70488"><animate attributeName="opacity" values="1;.2;1" dur="1.8s" repeatCount="indefinite"/></rect><rect x="34" y="0" width="10" height="10" rx="2" fill="#ffca00"><animate attributeName="opacity" values="1;.2;1" dur="1.8s" begin=".3s" repeatCount="indefinite"/></rect><rect x="34" y="20" width="10" height="10" rx="2" fill="#150458" stroke="#8b95a7" stroke-width="1"><animate attributeName="opacity" values="1;.2;1" dur="1.8s" begin=".6s" repeatCount="indefinite"/></rect></g>
+    <text x="140" y="196" text-anchor="middle" class="mo" font-size="15" letter-spacing="3.5" fill="#aab2c2">PANDAS</text>
+  </g>
+</g>
+<g transform="translate(360 280)" opacity="0">
+  <animate attributeName="opacity" from="0" to="1" dur="0.7s" begin="0.72s" fill="freeze"/>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" dur="4.0s" begin="0.72s" repeatCount="indefinite" calcMode="spline" keyTimes="0;.5;1" keySplines="0.4 0 0.2 1;0.4 0 0.2 1"/>
+    <rect width="280" height="230" rx="22" fill="url(#tile)" stroke="#1d2431" stroke-width="1.5"/>
+    <rect width="280" height="230" rx="22" fill="url(#halo)"/>
+    <g transform="translate(140 98)"><g>
+<polygon points="0,-46 40,-23 0,0 -40,-23" fill="#4dabcf"/>
+<polygon points="-40,-23 0,0 0,46 -40,23" fill="#4d77cf"/>
+<polygon points="40,-23 0,0 0,46 40,23" fill="#013243" stroke="#4dabcf" stroke-width="1.5"/>
+<animateTransform attributeName="transform" type="rotate" values="-8;8;-8" dur="4s" repeatCount="indefinite" calcMode="spline" keyTimes="0;.5;1" keySplines="0.4 0 0.2 1;0.4 0 0.2 1"/></g>
+<g stroke="#fff" stroke-width="2.5" stroke-linecap="round" opacity=".85">
+<path d="M-26 6V24M-14 12V30"><animate attributeName="opacity" values=".2;1;.2" dur="2ss" begin="0s" repeatCount="indefinite" /></path>
+<path d="M14 12V30M26 6V24"><animate attributeName="opacity" values="1;.2;1" dur="2ss" begin="0s" repeatCount="indefinite" /></path></g></g>
+    <text x="140" y="196" text-anchor="middle" class="mo" font-size="15" letter-spacing="3.5" fill="#aab2c2">NUMPY</text>
+  </g>
+</g>
+<g transform="translate(660 280)" opacity="0">
+  <animate attributeName="opacity" from="0" to="1" dur="0.7s" begin="0.84s" fill="freeze"/>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" dur="4.6s" begin="0.84s" repeatCount="indefinite" calcMode="spline" keyTimes="0;.5;1" keySplines="0.4 0 0.2 1;0.4 0 0.2 1"/>
+    <rect width="280" height="230" rx="22" fill="url(#tile)" stroke="#1d2431" stroke-width="1.5"/>
+    <rect width="280" height="230" rx="22" fill="url(#halo)"/>
+    <g transform="translate(140 98)"><g>
+<path d="M-42 -16C-30 -44 30 -44 42 -16C28 -30 -28 -30 -42 -16Z" fill="#f37626"/>
+<path d="M-42 16C-30 44 30 44 42 16C28 30 -28 30 -42 16Z" fill="#f37626"/>
+<circle r="14" fill="#8b95a7"><animate attributeName="r" values="14;17;14" dur="2.4s" repeatCount="indefinite"/></circle>
+<circle cx="-40" cy="-30" r="4" fill="#9e9e9e"/><circle cx="40" cy="30" r="3.5" fill="#9e9e9e"/>
+<animateTransform attributeName="transform" type="rotate" values="0;0;360" keyTimes="0;.15;1" dur="9s" repeatCount="indefinite"/></g></g>
+    <text x="140" y="196" text-anchor="middle" class="mo" font-size="15" letter-spacing="3.5" fill="#aab2c2">JUPYTER</text>
+  </g>
+</g>
+<g transform="translate(960 280)" opacity="0">
+  <animate attributeName="opacity" from="0" to="1" dur="0.7s" begin="0.96s" fill="freeze"/>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" dur="5.2s" begin="0.96s" repeatCount="indefinite" calcMode="spline" keyTimes="0;.5;1" keySplines="0.4 0 0.2 1;0.4 0 0.2 1"/>
+    <rect width="280" height="230" rx="22" fill="url(#tile)" stroke="#1d2431" stroke-width="1.5"/>
+    <rect width="280" height="230" rx="22" fill="url(#halo)"/>
+    <g transform="translate(140 98)"><g transform="rotate(45)"><rect x="-38" y="-38" width="76" height="76" rx="12" fill="#f05032"/></g>
+<g stroke="#fff" stroke-width="5" stroke-linecap="round" fill="none">
+<path d="M-8 -14V14" stroke-dasharray="30" stroke-dashoffset="30"><animate attributeName="stroke-dashoffset" values="30;0;0;30" keyTimes="0;.3;.85;1" dur="3.2s" repeatCount="indefinite"/></path>
+<path d="M-8 2C-8 -8 12 -2 12 -14" stroke-dasharray="40" stroke-dashoffset="40"><animate attributeName="stroke-dashoffset" values="40;40;0;0;40" keyTimes="0;.25;.55;.85;1" dur="3.2s" repeatCount="indefinite"/></path></g>
+<g fill="#fff"><circle cx="-8" cy="-14" r="6"/><circle cx="-8" cy="14" r="6"/>
+<circle cx="12" cy="-14" r="6"><animate attributeName="r" values="0;0;6;6;0" keyTimes="0;.5;.6;.85;1" dur="3.2s" repeatCount="indefinite"/></circle></g></g>
+    <text x="140" y="196" text-anchor="middle" class="mo" font-size="15" letter-spacing="3.5" fill="#aab2c2">GIT</text>
+  </g>
+</g>
+<g transform="translate(1260 280)" opacity="0">
+  <animate attributeName="opacity" from="0" to="1" dur="0.7s" begin="1.08s" fill="freeze"/>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" dur="4.0s" begin="1.08s" repeatCount="indefinite" calcMode="spline" keyTimes="0;.5;1" keySplines="0.4 0 0.2 1;0.4 0 0.2 1"/>
+    <rect width="280" height="230" rx="22" fill="url(#tile)" stroke="#1d2431" stroke-width="1.5"/>
+    <rect width="280" height="230" rx="22" fill="url(#halo)"/>
+    <g transform="translate(140 98)"><circle r="44" fill="#181c24" stroke="#aab2c2" stroke-width="3"/>
+<path id="gp" d="M-14 -18V10C-14 22 -4 22 10 22" fill="none" stroke="#eceff4" stroke-width="4" stroke-linecap="round"/>
+<circle cx="-14" cy="-18" r="6" fill="#eceff4"/><circle cx="14" cy="22" r="6" fill="#eceff4"/>
+<path d="M14 -18V4" stroke="#eceff4" stroke-width="4" stroke-linecap="round"/><circle cx="14" cy="-18" r="6" fill="#eceff4"/>
+<circle r="4.5" fill="#f2c811"><animateMotion dur="2.6s" repeatCount="indefinite" path="M-14 -18V10C-14 22 -4 22 10 22"/></circle></g>
+    <text x="140" y="196" text-anchor="middle" class="mo" font-size="15" letter-spacing="3.5" fill="#aab2c2">GITHUB</text>
+  </g>
+</g>
+</svg>
