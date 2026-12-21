@@ -79,31 +79,56 @@ I enjoy exploring data, discovering patterns and building dashboards that make n
 
 ## Skills
 
-<sub>Click a logo to open the tool's site.</sub>
+<sub>Click a badge to open the tool's site.</sub>
 
-<p align="center">
-<a href="https://www.microsoft.com/microsoft-365/excel" title="Excel"><img src="https://img.icons8.com/color/192/microsoft-excel-2019--v1.png" width="84" height="84" alt="Excel" /></a>&nbsp;&nbsp;
-<a href="https://powerbi.microsoft.com/" title="Power BI"><img src="https://img.icons8.com/color/192/power-bi.png" width="84" height="84" alt="Power BI" /></a>&nbsp;&nbsp;
-<a href="https://www.tableau.com/" title="Tableau"><img src="https://img.icons8.com/color/192/tableau-software.png" width="84" height="84" alt="Tableau" /></a>&nbsp;&nbsp;
-<a href="https://www.postgresql.org/" title="SQL"><img src="https://skillicons.dev/icons?i=postgres&theme=dark" width="84" height="84" alt="SQL" /></a>&nbsp;&nbsp;
-<a href="https://www.python.org/" title="Python"><img src="https://skillicons.dev/icons?i=py&theme=dark" width="84" height="84" alt="Python" /></a>
-<br/>
-<a href="https://pandas.pydata.org/" title="Pandas"><img src="https://skillicons.dev/icons?i=pandas&theme=dark" width="84" height="84" alt="Pandas" /></a>&nbsp;&nbsp;
-<a href="https://numpy.org/" title="NumPy"><img src="https://skillicons.dev/icons?i=numpy&theme=dark" width="84" height="84" alt="NumPy" /></a>&nbsp;&nbsp;
-<a href="https://jupyter.org/" title="Jupyter"><img src="https://skillicons.dev/icons?i=jupyter&theme=dark" width="84" height="84" alt="Jupyter" /></a>&nbsp;&nbsp;
-<a href="https://git-scm.com/" title="Git"><img src="https://skillicons.dev/icons?i=git&theme=dark" width="84" height="84" alt="Git" /></a>&nbsp;&nbsp;
-<a href="https://github.com/moh81676-afk" title="GitHub"><img src="https://skillicons.dev/icons?i=github&theme=dark" width="84" height="84" alt="GitHub" /></a>
-</p>
+<table>
+<tr>
+<td width="190" valign="middle"><b>Business intelligence</b></td>
+<td>
+<a href="https://powerbi.microsoft.com/" title="Power BI"><img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI" /></a>
+<a href="https://www.tableau.com/" title="Tableau"><img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white" alt="Tableau" /></a>
+<a href="https://learn.microsoft.com/dax/" title="Power Query & DAX"><img src="https://img.shields.io/badge/Power%20Query%20%26%20DAX-3a2c05?style=for-the-badge&logo=microsoft&logoColor=white" alt="Power Query & DAX" /></a>
+</td>
+</tr>
+<tr>
+<td width="190" valign="middle"><b>Spreadsheets</b></td>
+<td>
+<a href="https://www.microsoft.com/microsoft-365/excel" title="Excel"><img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Excel" /></a>
+</td>
+</tr>
+<tr>
+<td width="190" valign="middle"><b>Databases</b></td>
+<td>
+<a href="https://www.postgresql.org/" title="SQL"><img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" /></a>
+</td>
+</tr>
+<tr>
+<td width="190" valign="middle"><b>Programming (learning)</b></td>
+<td>
+<a href="https://www.python.org/" title="Python"><img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" /></a>
+<a href="https://pandas.pydata.org/" title="Pandas"><img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" /></a>
+<a href="https://numpy.org/" title="NumPy"><img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" /></a>
+<a href="https://jupyter.org/" title="Jupyter"><img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter" /></a>
+</td>
+</tr>
+<tr>
+<td width="190" valign="middle"><b>Tooling</b></td>
+<td>
+<a href="https://git-scm.com/" title="Git"><img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" /></a>
+<a href="https://github.com/moh81676-afk" title="GitHub"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+</td>
+</tr>
+</table>
 
 <details>
 <summary><b>What I do with them</b> &nbsp;·&nbsp; click to expand</summary>
 <br/>
 
-- **Business intelligence:** Power BI, Power Query, DAX, star-schema modeling, Tableau.
-- **Spreadsheets:** Excel formulas, pivot tables, conditional formatting, dashboards, KPI design.
-- **Databases:** SQL (SELECT, JOINs, aggregations).
-- **Programming:** Python, Pandas, NumPy, Jupyter (currently learning).
-- **Tooling:** Git, GitHub, VS Code.
+- **Power BI and Tableau:** Power Query cleaning, star-schema models, DAX measures, interactive dashboards.
+- **Excel:** formulas, pivot tables, conditional formatting, KPI design.
+- **SQL:** SELECT, JOINs, aggregations.
+- **Python:** data analysis with Pandas, NumPy and Jupyter (currently learning).
+- **Git and GitHub:** version control for all my projects.
 
 </details>
 
