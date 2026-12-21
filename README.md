@@ -10,15 +10,17 @@
 
 ## About
 
+<img src="assets/about.webp" alt="Data Analytics, Business Intelligence, Data Visualization, AI Engineering, Continuous Learning" width="100%" />
+
 I am a university student at **Tanta University** (Educational Technology, class of 2028), passionate about **Data Analytics**, AI engineering and building technology-driven solutions.
 
 I enjoy exploring data, discovering patterns and building dashboards that make numbers easy to understand. I'm looking for a **Junior Data Analyst** role or internship where I can keep growing.
 
-**Data Analytics** · **Business Intelligence** · **Data Visualization** · **AI Engineering** · **Continuous Learning**
-
 <sub>Click a section below to expand it.</sub>
 
 ## Projects
+
+<img src="assets/projects.webp" alt="Projects: UK Train Rides, DataWise AI, Global Economy, Sales Performance, Sales Analysis, Student Performance, Excel Trackers" width="100%" />
 
 <details open>
 <summary><b>UK Train Rides Analysis</b> &nbsp;·&nbsp; Power BI, Power Query, DAX</summary>
@@ -94,11 +96,13 @@ More on the [portfolio](https://mohamed-ali-portfolio.mo-engineer.workers.dev/).
 
 ## Skills
 
-<img src="assets/skills.svg" alt="Skills: Excel, Power BI, Tableau, SQL, Python, Pandas, NumPy, Jupyter, Git, GitHub" width="100%" />
+<img src="assets/skills.webp" alt="Skills: Excel, Power BI, Tableau, SQL, Python, Pandas, NumPy, Jupyter, Git, GitHub" width="100%" />
 
 **Business intelligence:** Power BI, Power Query, DAX, star-schema modeling, Tableau. &nbsp;·&nbsp; **Spreadsheets:** Excel formulas, pivot tables, conditional formatting, dashboards. &nbsp;·&nbsp; **Databases:** SQL (SELECT, JOINs, aggregations). &nbsp;·&nbsp; **Programming:** Python, Pandas, NumPy, Jupyter (currently learning). &nbsp;·&nbsp; **Tooling:** Git, GitHub, VS Code.
 
 ## Certificates
+
+<img src="assets/certificates.webp" alt="Certificates: NextGen Institute, Tanta University, IBM SkillsBuild, OpenAI Academy, Microsoft and DEPI" width="100%" />
 
 <details open>
 <summary><b>Data Analytics Internship Program</b> &nbsp;·&nbsp; NextGen Institute</summary>
@@ -143,6 +147,8 @@ Professional certificate in data analysis, and the Junior Data Analyst track of 
 Previous experience: one year of internship work in data analysis.
 
 ## Contact
+
+<img src="assets/contact.webp" alt="Contact: email, LinkedIn, portfolio, Tanta Egypt" width="100%" />
 
 - Email: [mohammed.ali.shabl1@gmail.com](mailto:mohammed.ali.shabl1@gmail.com)
 - LinkedIn: [mohamedali-zaho](https://linkedin.com/in/mohamedali-zaho)
