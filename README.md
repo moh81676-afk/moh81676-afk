@@ -109,36 +109,21 @@ I enjoy exploring data, discovering patterns and building dashboards that make n
 
 ## Certificates
 
-<sub>Click a certificate to view it full size.</sub>
+<sub>Click a badge to verify or view the certificate.</sub>
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="assets/certificates/nextgen-data-analytics.webp" title="Open the certificate"><img src="assets/certificates/nextgen-data-analytics.webp" alt="Data Analytics Internship Program, NextGen Institute" width="100%" /></a>
-<br/><b>Data Analytics Internship Program</b>
-<br/><sub>NEXTGEN INSTITUTE · OCT – NOV 2026 · 30 H</sub>
-</td>
-<td width="50%" valign="top">
-<a href="assets/certificates/excel-powerbi.webp" title="Open the certificate"><img src="assets/certificates/excel-powerbi.webp" alt="Data Analysis with Excel and Power BI, Tanta University" width="100%" /></a>
-<br/><b>Data Analysis with Excel & Power BI</b>
-<br/><sub>TANTA UNIVERSITY · NOV 2025 – FEB 2026 · 90 H</sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://www.credly.com/badges/4c0be42c-8e95-42b1-9e5e-2ae816c76ecd" title="Verify on Credly"><img src="assets/certificates/ibm-data-fundamentals.webp" alt="Data Fundamentals, IBM SkillsBuild" width="100%" /></a>
-<br/><b>Data Fundamentals</b> &nbsp;·&nbsp; <a href="https://www.credly.com/badges/4c0be42c-8e95-42b1-9e5e-2ae816c76ecd">Verify</a>
-<br/><sub>IBM SKILLSBUILD · AUG 2026</sub>
-</td>
-<td width="50%" valign="top">
-<a href="https://oaiacademy.credential.net/ee21eda5-f851-460c-8dd2-4f908e56b09b" title="Verify the credential"><img src="assets/certificates/openai-ai-foundations.webp" alt="AI Foundations, OpenAI Academy" width="100%" /></a>
-<br/><b>AI Foundations</b> &nbsp;·&nbsp; <a href="https://oaiacademy.credential.net/ee21eda5-f851-460c-8dd2-4f908e56b09b">Verify</a>
-<br/><sub>OPENAI ACADEMY · DEC 2026</sub>
-</td>
-</tr>
-</table>
+<p align="center">
+<a href="https://mohamed-ali-portfolio.mo-engineer.workers.dev/#certificates" title="Data Analytics Internship Program, 30 hours, Oct to Nov 2026"><img src="https://img.shields.io/badge/NextGen%20Institute-Data%20Analytics%20Internship%20%C2%B7%2030%20h-2f5bff?style=for-the-badge&logo=databricks&logoColor=white" alt="NextGen Institute, Data Analytics Internship Program" /></a>
+<br/>
+<a href="https://mohamed-ali-portfolio.mo-engineer.workers.dev/#certificates" title="Data Analysis with Excel and Power BI, 90 hours, Nov 2025 to Feb 2026"><img src="https://img.shields.io/badge/Tanta%20University-Excel%20%26%20Power%20BI%20%C2%B7%2090%20h-217346?style=for-the-badge&logo=powerbi&logoColor=white" alt="Tanta University, Data Analysis with Excel and Power BI" /></a>
+<br/>
+<a href="https://www.credly.com/badges/4c0be42c-8e95-42b1-9e5e-2ae816c76ecd" title="Verify on Credly"><img src="https://img.shields.io/badge/IBM%20SkillsBuild-Data%20Fundamentals-1f70c1?style=for-the-badge&logo=ibm&logoColor=white" alt="IBM SkillsBuild, Data Fundamentals" /></a>
+<br/>
+<a href="https://oaiacademy.credential.net/ee21eda5-f851-460c-8dd2-4f908e56b09b" title="Verify the credential"><img src="https://img.shields.io/badge/OpenAI%20Academy-AI%20Foundations-10a37f?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI Academy, AI Foundations" /></a>
+<br/>
+<a href="https://mohamed-ali-portfolio.mo-engineer.workers.dev/#certificates" title="Microsoft Professional Certificate and DEPI track"><img src="https://img.shields.io/badge/Microsoft%20%C2%B7%20DEPI-Data%20Analysis%20Certificate%20%26%20Junior%20Data%20Analyst%20Track-e8762c?style=for-the-badge&logo=microsoft&logoColor=white" alt="Microsoft and DEPI, Data Analysis" /></a>
+</p>
 
-Also: **Microsoft Professional Certificate in Data Analysis**, the **DEPI** Junior Data Analyst track, and one year of internship work in data analysis. More certificates are on the [portfolio](https://mohamed-ali-portfolio.mo-engineer.workers.dev/#certificates).
+<p align="center">All certificates, with images: <a href="https://mohamed-ali-portfolio.mo-engineer.workers.dev/#certificates"><b>open on the portfolio</b></a></p>
 
 ## Contact
 
